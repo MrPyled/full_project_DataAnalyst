@@ -1,0 +1,31 @@
+Project Description:
+
+This project is a data analysis and SQL integration project where I combined the power of Pandas in Python with SQL queries to analyze a retail dataset (Grok Sales data).
+
+First, I used Pandas to load the dataset from CSV, explore its structure, clean missing values, and perform exploratory analysis.
+
+I checked the first rows, data types, missing values, and distribution of sales.
+
+I created new features like YearMonth and Year extracted from the order date.
+
+I analyzed sales by category, detected outliers using the IQR method, and visualized top-performing cities by sales and quantity using bar charts.
+
+I also calculated basic statistics such as mean and standard deviation of sales, and tracked sales trends over time.
+
+Second, I connected the same data through SQLite to practice SQL queries directly on the database.
+
+I wrote queries to explore the data (select, filter, group, aggregate).
+
+I analyzed sales by region, sub-category, and customers with frequent purchases.
+
+I checked for negative sales, compared total sales between 2016 and 2017, and found the month with the highest sales.
+
+Finally, I calculated total sales for specific categories such as Technology.
+
+✨ What makes this project special is that it shows how I can work in both worlds (Python and SQL):
+
+With Pandas, I can clean, transform, and visualize the data.
+
+With SQL, I can query, aggregate, and analyze data efficiently at the database level.
+
+This dual approach gave me a deeper understanding of data workflows, from raw data → cleaning → analysis → insights → visualization
